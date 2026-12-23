@@ -38,8 +38,7 @@ const Category =()=>{
 
     return (
     <section className="category-section">
-      {/* Thevaipatta section heading inga add pannikalam */}
-      <h2 className="section-title">Categories</h2>
+      <h1 className="section-title">Categories</h1>
 
       <div className="grid-container">
         {categories.map((i, index) => {
