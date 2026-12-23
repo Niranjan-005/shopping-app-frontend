@@ -1,0 +1,53 @@
+.category-section {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Oru row-la 4 boxes */
+  gap: 20px; /* Boxes-ku naduvula space */
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 15px;
+  background-color: #ffffff;
+}
+
+.box img {
+  border-radius: 20px;
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+}
+
+.box h4 {
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+/* Mobile & Tablet responsive design */
+@media (max-width: 900px) {
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr); /* Tablet-la 2 boxes */
+  }
+}
+
+@media (max-width: 500px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* Mobile-la 1 box */
+  }
+}

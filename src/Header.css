@@ -1,0 +1,33 @@
+.header-container{
+    width: 100%;
+    background-color: black;
+    height: 80px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.menu{
+    display: flex;
+    gap: 20px;
+}
+
+.icons{
+    display: flex;
+    gap: 20px;
+}
+
+.scroll-container{
+    height: 40px;
+    display: flex;
+    align-items:center;
+    font-size: 15px;
+    font-weight:500;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+}
